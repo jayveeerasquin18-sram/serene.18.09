@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with SERENE AI Watch. Questions, support, or partnership inquiries? We'd love to hear from you.">
+  <meta property="og:title" content="SERENE AI Watch - Contact Us">
+  <meta property="og:description" content="Contact the SERENE team for questions, support, or inquiries.">
+  <meta property="og:type" content="website">
+  <title>Contact - SERENE AI Watch</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <div class="logo">SERENE</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="showcase.html">Showcase</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="colors.html">Variants</a></li>
+        <li><a href="launch.html">Launching</a></li>
+        <li><a href="promo.html">Promotion</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <div class="search-container" style="position: relative;">
+          <button type="button" id="search-btn" class="search-btn" aria-label="Open search" aria-expanded="false">
+            <i class="fas fa-search"></i>
+          </button>
+          <div id="search-dropdown" class="search-dropdown">
+            <input type="text" id="search-input" placeholder="Search..." style="width: 100%; background: none; border: none; color: var(--text-light); outline: none; margin-bottom: 1rem;">
+          </div>
+        <button type="button" id="cart-btn" class="cart-btn" style="position: relative;" aria-label="Shopping cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-badge" class="cart-badge" style="display: none;">0</span>
+        </button>
+        <button type="button" class="mobile-menu" aria-label="Toggle menu" aria-expanded="false">
+          <div class="hamburger"></div>
+          <div class="hamburger"></div>
+          <div class="hamburger"></div>
+        </button>
+      </div>
+    <div id="cart-popup" class="cart-popup"></div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" style="padding: 2rem 0;">
+    <div style="text-align: center;">
+      <h1 class="section-title">Get In Touch</h1>
+      <p style="max-width: 600px; margin: 0 auto 4rem; font-size: 1.3rem;">Questions about SERENE? We'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- Contact Content -->
+  <section class="section">
+    <div class="card-grid">
+      <!-- Contact Form -->
+      <div class="contact-grid-form">
+        <form id="contact-form" class="contact-form">
+          <div class="form-group">
+            <input type="text" name="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" name="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <textarea name="message" rows="6" placeholder="Your Message" required style="resize: vertical;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.2rem; padding: 1.5rem;">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="contact-info-wrapper">
+        <h3 class="contact-info-heading">Contact Information</h3>
+        <div class="contact-info-list">
+          <!-- Phone -->
+          <div class="contact-item">
+            <div class="contact-icon-box phone">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div class="contact-text">
+              <div class="contact-label">Phone</div>
+              <a href="tel:+18885551234" class="contact-value">+63 949 4387 332</a>
+            </div>
+          </div>
+          <!-- Email -->
+          <div class="contact-item">
+            <div class="contact-icon-box email">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-text">
+              <div class="contact-label">Email</div>
+              <a href="mailto:hello@aurorawatch.com" class="contact-value">hello@serenewatch.com</a>
+            </div>
+          </div>
+          <!-- Address -->
+          <div class="contact-item">
+            <div class="contact-icon-box address">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-text">
+              <div class="contact-label">Address</div>
+              <div class="contact-value">Jimenez 178 blvd<br>Mapandan, Pangasinan</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social Media -->
+        <div class="contact-social-section">
+          <h4 class="contact-social-heading">Follow Us</h4>
+          <div class="contact-social-links">
+            <a href="#" class="contact-social-link" aria-label="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="#" class="contact-social-link" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="contact-social-link" aria-label="LinkedIn">
+              <i class="fab fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="logo">SERENE</div>
+        <p>The future of time on your wrist. Advanced AI, premium craftsmanship, and futuristic design.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      <div class="footer-links">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="colors.html">Variants</a></li>
+          <li><a href="showcase.html">Showcase</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="launch.html">Launch</a></li>
+          <li><a href="promo.html">Promotions</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Help Center</a></li>
+          <li><a href="contact.html">Warranty</a></li>
+          <li><a href="contact.html">Returns</a></li>
+          <li><a href="contact.html">Shipping</a></li>
+        </ul>
+      </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 SERENE AI Watch. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

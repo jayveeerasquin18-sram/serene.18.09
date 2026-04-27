@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Choose your SERENE AI Watch edition. Basic, Pro, and Limited Edition pricing with premium features for every lifestyle.">
+  <meta property="og:title" content="SERENE AI Watch - Pricing">
+  <meta property="og:description" content="Premium smartwatch pricing for every lifestyle. Basic, Pro, and Limited Edition.">
+  <meta property="og:type" content="website">
+  <title>Pricing - SERENE AI Watch</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <div class="logo">SERENE</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="showcase.html">Showcase</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="colors.html">Variants</a></li>
+        <li><a href="launch.html">Launching</a></li>
+        <li><a href="promo.html">Promotion</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <div class="search-container" style="position: relative;">
+          <button type="button" id="search-btn" class="search-btn" aria-label="Open search" aria-expanded="false">
+            <i class="fas fa-search"></i>
+          </button>
+          <div id="search-dropdown" class="search-dropdown">
+            <input type="text" id="search-input" placeholder="Search pricing..." style="width: 100%; background: none; border: none; color: var(--text-light); outline: none; margin-bottom: 1rem;">
+          </div>
+        <button type="button" id="cart-btn" class="cart-btn" style="position: relative;" aria-label="Shopping cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-badge" class="cart-badge" style="display: none;">0</span>
+        </button>
+        <button type="button" class="mobile-menu" aria-label="Toggle menu" aria-expanded="false">
+          <div class="hamburger"></div>
+          <div class="hamburger"></div>
+          <div class="hamburger"></div>
+        </button>
+      </div>
+    <div id="cart-popup" class="cart-popup"></div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" style="padding: 2rem 0;">
+    <div style="text-align: center;">
+      <h1 class="section-title">Choose Your Edition</h1>
+      <p style="max-width: 700px; margin: 0 auto 4rem; font-size: 1.3rem;">Premium quality for every lifestyle. All editions include our lifetime warranty.</p>
+    </div>
+  </section>
+
+  <!-- Selected Variant Display -->
+  <section class="section" id="selected-variant-section" style="display: none;">
+    <div class="selected-variant-display">
+      <div class="selected-variant-image">
+        <img id="selected-variant-img" src="" alt="Selected Watch" class="watch-image">
+        <div class="watch-glow"></div>
+      </div>
+      <div class="selected-variant-info">
+        <div class="selected-variant-label">Your Selected Watch</div>
+        <h2 id="selected-variant-name" class="section-title" style="text-align: left; margin-bottom: 0.5rem;"></h2>
+        <p id="selected-variant-color" class="variant-subtitle" style="margin: 0;"></p>
+        <a href="colors.html" class="btn btn-secondary" style="margin-top: 1.5rem; font-size: 0.95rem; padding: 0.8rem 1.8rem;">
+          <i class="fas fa-arrow-left"></i> Change Variant
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Premium Pricing Section -->
+  <section class="section pricing-section premium-pricing-section">
+    <div class="pricing-particles">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    
+    <div class="pricing-grid premium-pricing-grid">
+      <!-- Basic Plan -->
+      <div class="pricing-card premium-pricing-card" data-plan="basic">
+        <div class="pricing-card-inner">
+          <div class="pricing-icon-wrapper">
+            <div class="pricing-icon-glow glow-purple"></div>
+            <div class="pricing-icon icon-purple">
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+          <div class="pricing-card-header">
+            <h3 class="plan-title">Basic</h3>
+            <div class="plan-subtitle">Essential Smartwatch</div>
+          </div>
+          <div class="plan-price">
+            <span class="price-currency">₱</span>
+            <span class="price-value">11,199</span>
+          </div>
+          <ul class="pricing-features premium-pricing-features">
+            <li><i class="fas fa-check"></i> Essential Health Tracking</li>
+            <li><i class="fas fa-check"></i> AMOLED Display</li>
+            <li><i class="fas fa-check"></i> Wireless Charging</li>
+            <li><i class="fas fa-check"></i> 5 ATM Water Resistant</li>
+            <li><i class="fas fa-check"></i> Basic AI Features</li>
+          </ul>
+          <button type="button" class="btn btn-primary add-to-cart pricing-btn" data-product="SERENE Basic" data-price="11199" data-image="BlueWatch.jpg">
+            <i class="fas fa-shopping-cart"></i> Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- Pro Plan (Featured) -->
+      <div class="pricing-card premium-pricing-card pricing-featured" data-plan="pro">
+        <div class="pricing-badge premium-pricing-badge">MOST POPULAR</div>
+        <div class="pricing-card-inner">
+          <div class="pricing-icon-wrapper">
+            <div class="pricing-icon-glow glow-gold"></div>
+            <div class="pricing-icon icon-gold">
+              <i class="fas fa-crown"></i>
+            </div>
+          </div>
+          <div class="pricing-card-header">
+            <h3 class="plan-title">Pro</h3>
+            <div class="plan-subtitle">Advanced AI Experience</div>
+          </div>
+          <div class="plan-price">
+            <span class="price-currency">₱</span>
+            <span class="price-value">16,799</span>
+          </div>
+          <ul class="pricing-features premium-pricing-features">
+            <li><i class="fas fa-check"></i> Everything in Basic</li>
+            <li><i class="fas fa-check"></i> Advanced AI Assistant</li>
+            <li><i class="fas fa-check"></i> Full Health Suite</li>
+            <li><i class="fas fa-check"></i> Sleep Tracking</li>
+            <li><i class="fas fa-check"></i> GPS Navigation</li>
+            <li><i class="fas fa-check"></i> 10 ATM Water Resistant</li>
+          </ul>
+          <button type="button" class="btn btn-primary add-to-cart pricing-btn" data-product="SERENE Pro" data-price="16799" data-image="PurpleWatch.jpg">
+            <i class="fas fa-shopping-cart"></i> Add to Cart
+            </button>
+        </div>
+      </div>
+
+      <!-- Limited Edition Plan -->
+      <div class="pricing-card premium-pricing-card" data-plan="limited">
+        <div class="pricing-card-inner">
+          <div class="pricing-icon-wrapper">
+            <div class="pricing-icon-glow glow-pink"></div>
+            <div class="pricing-icon icon-pink">
+              <i class="fas fa-gem"></i>
+            </div>
+          </div>
+          <div class="pricing-card-header">
+            <h3 class="plan-title">Limited Edition</h3>
+            <div class="plan-subtitle">Ultimate Luxury</div>
+          </div>
+          <div class="plan-price">
+            <span class="price-currency">₱</span>
+            <span class="price-value">27,999</span>
+          </div>
+          <ul class="pricing-features premium-pricing-features">
+            <li><i class="fas fa-check"></i> Everything in Pro</li>
+            <li><i class="fas fa-check"></i> 18K Gold Plating</li>
+            <li><i class="fas fa-check"></i> Sapphire Crystal</li>
+            <li><i class="fas fa-check"></i> Limited to 999 Units</li>
+            <li><i class="fas fa-check"></i> Personalized Engraving</li>
+            <li><i class="fas fa-check"></i> Luxury Gift Box</li>
+          </ul>
+          <button type="button" class="btn btn-primary add-to-cart pricing-btn" data-product="SERENE Limited Edition" data-price="27999" data-image="GoldWatch.jpg">
+            <i class="fas fa-shopping-cart"></i> Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison Table -->
+  <section class="section">
+    <h2 class="section-title" style="text-align: center; margin-bottom: 3rem;">Feature Comparison</h2>
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; border-collapse: collapse; background: var(--glass-bg); backdrop-filter: blur(20px); border-radius: 20px; border: 1px solid var(--glass-border);">
+        <thead>
+          <tr style="background: linear-gradient(90deg, var(--primary-purple), var(--gold));">
+            <th style="padding: 1.5rem; text-align: left; color: white;">Feature</th>
+            <th style="padding: 1.5rem; color: white;">Basic</th>
+            <th style="padding: 1.5rem; color: white;">Pro</th>
+            <th style="padding: 1.5rem; color: white;">Limited</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid var(--glass-border);">
+            <td style="padding: 1.5rem;">AI Voice Assistant</td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--glass-border);">
+            <td style="padding: 1.5rem;">GPS Navigation</td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--glass-border);">
+            <td style="padding: 1.5rem;">Sleep Tracking</td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--glass-border);">
+            <td style="padding: 1.5rem;">ECG & Blood Oxygen</td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--glass-border);">
+            <td style="padding: 1.5rem;">Water Resistance</td>
+            <td style="padding: 1.5rem; text-align: center;">5 ATM</td>
+            <td style="padding: 1.5rem; text-align: center;">10 ATM</td>
+            <td style="padding: 1.5rem; text-align: center;">10 ATM</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--glass-border);">
+            <td style="padding: 1.5rem;">Wireless Charging</td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--glass-border);">
+            <td style="padding: 1.5rem;">Always-On AMOLED</td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--glass-border);">
+            <td style="padding: 1.5rem;">18K Gold Plating</td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--glass-border);">
+            <td style="padding: 1.5rem;">Sapphire Crystal</td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--glass-border);">
+            <td style="padding: 1.5rem;">Personalized Engraving</td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+          </tr>
+          <tr>
+            <td style="padding: 1.5rem;">Lifetime Warranty</td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+            <td style="padding: 1.5rem; text-align: center;"><i class="fas fa-check" style="color: var(--gold);"></i></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="logo">SERENE</div>
+        <p>The future of time on your wrist. Advanced AI, premium craftsmanship, and futuristic design.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="colors.html">Variants</a></li>
+          <li><a href="showcase.html">Showcase</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="launch.html">Launch</a></li>
+          <li><a href="promo.html">Promotions</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Help Center</a></li>
+          <li><a href="contact.html">Warranty</a></li>
+          <li><a href="contact.html">Returns</a></li>
+          <li><a href="contact.html">Shipping</a></li>
+        </ul>
+      </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 SERENE AI Watch. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

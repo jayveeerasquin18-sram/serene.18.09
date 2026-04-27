@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Exclusive launch promotions for SERENE AI Watch. Unlock premium bundles, early access perks, and limited-time offers.">
+  <meta property="og:title" content="SERENE AI Watch - Launch Promotions">
+  <meta property="og:description" content="Exclusive launch bundles and limited-time offers for SERENE AI Watch.">
+  <meta property="og:type" content="website">
+  <title>Promotion - SERENE AI Watch</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <div class="logo">SERENE</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="showcase.html">Showcase</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="colors.html">Variants</a></li>
+        <li><a href="launch.html">Launching</a></li>
+        <li><a href="promo.html">Promotion</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <div class="search-container" style="position: relative;">
+          <button type="button" id="search-btn" class="search-btn" aria-label="Open search" aria-expanded="false">
+            <i class="fas fa-search"></i>
+          </button>
+          <div id="search-dropdown" class="search-dropdown">
+            <input type="text" id="search-input" placeholder="Search offers..." style="width: 100%; background: none; border: none; color: var(--text-light); outline: none; margin-bottom: 1rem;">
+          </div>
+        <button type="button" id="cart-btn" class="cart-btn" style="position: relative;" aria-label="Shopping cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-badge" class="cart-badge" style="display: none;">0</span>
+        </button>
+        <button type="button" class="mobile-menu" aria-label="Toggle menu" aria-expanded="false">
+          <div class="hamburger"></div>
+          <div class="hamburger"></div>
+          <div class="hamburger"></div>
+        </button>
+      </div>
+    <div id="cart-popup" class="cart-popup"></div>
+  </nav>
+
+  <!-- Promotion Hero -->
+  <section class="hero" style="background: linear-gradient(135deg, var(--primary-purple) 0%, #7c3aed 100%); color: white; text-align: center; padding: 8rem 5% 4rem;">
+    <h1 style="font-size: clamp(3rem, 8vw, 6rem); margin-bottom: 1rem; filter: drop-shadow(0 10px 30px rgba(0,0,0,0.3));">Exclusive Launch Promotions</h1>
+    <h2 style="font-size: 2rem; margin-bottom: 2rem; opacity: 0.95;">Unlock Premium Perks When You Order Today</h2>
+    <p style="font-size: 1.4rem; max-width: 700px; margin: 0 auto 3rem;">Be among the first to experience SERENE AI Watch with curated bundles designed for pioneers.</p>
+
+    <div style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;">
+      <a href="#bundles" class="btn" style="background: var(--gold); color: var(--dark-bg); font-size: 1.2rem; padding: 1.5rem 3rem;">
+        <i class="fas fa-gift"></i> Explore Bundles
+      </a>
+      <a href="#best-choice" class="btn btn-secondary" style="font-size: 1.2rem; padding: 1.5rem 3rem;">
+        <i class="fas fa-star"></i> Best Choice
+      </a>
+    </div>
+  </section>
+
+  <!-- Promotion Bundles -->
+  <section id="bundles" class="section">
+    <h2 class="section-title">Launch Bundles</h2>
+    <div class="card-grid">
+      <!-- Bundle 1 -->
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-magnet"></i>
+        </div>
+        <h3>Future Begins Bundle</h3>
+        <p style="margin-bottom: 1rem;">Buy an SERENE AI Watch and get:</p>
+        <ul style="text-align: left; margin-bottom: 1.5rem; padding-left: 1.2rem; color: var(--text-muted);">
+          <li>Free premium magnetic strap</li>
+          <li>Exclusive charging dock</li>
+          <li>Limited-edition digital watch faces</li>
+        </ul>
+        <p style="font-style: italic; color: var(--gold); font-weight: 600;">"Your future, fully equipped."</p>
+        <a href="pricing.html" class="btn btn-secondary" style="width: 100%; margin-top: 1rem;">Choose Bundle</a>
+      </div>
+
+      <!-- Bundle 2 -->
+      <div class="feature-card pricing-featured" style="position: relative;">
+        <div class="pricing-badge">Recommended</div>
+        <div class="feature-icon" style="background: linear-gradient(45deg, var(--gold), #fbbf24); color: var(--dark-bg);">
+          <i class="fas fa-gem"></i>
+        </div>
+        <h3>Launch Edition Exclusive</h3>
+        <p style="margin-bottom: 1rem;">For a limited time, every purchase includes:</p>
+        <ul style="text-align: left; margin-bottom: 1.5rem; padding-left: 1.2rem; color: var(--text-muted);">
+          <li>Personalized engraving</li>
+          <li>VIP early access to upcoming features</li>
+          <li>1-year extended warranty</li>
+        </ul>
+        <p style="font-style: italic; color: var(--gold); font-weight: 600;">"Own the first. Experience the future."</p>
+        <a href="pricing.html" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Claim Exclusive</a>
+      </div>
+
+      <!-- Bundle 3 -->
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-exchange-alt"></i>
+        </div>
+        <h3>Upgrade to Intelligence</h3>
+        <p style="margin-bottom: 1rem;">Trade in any old watch and receive:</p>
+        <ul style="text-align: left; margin-bottom: 1.5rem; padding-left: 1.2rem; color: var(--text-muted);">
+          <li>Special upgrade discount</li>
+          <li>Free setup and customization</li>
+          <li>Complimentary premium packaging</li>
+        </ul>
+        <p style="font-style: italic; color: var(--gold); font-weight: 600;">"Upgrade your time. Upgrade your life."</p>
+        <a href="pricing.html" class="btn btn-secondary" style="width: 100%; margin-top: 1rem;">Upgrade Now</a>
+      </div>
+
+      <!-- Bundle 4 -->
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-crown"></i>
+        </div>
+        <h3>Elite Owner Rewards</h3>
+        <p style="margin-bottom: 1rem;">Every purchase unlocks:</p>
+        <ul style="text-align: left; margin-bottom: 1.5rem; padding-left: 1.2rem; color: var(--text-muted);">
+          <li>Access to exclusive watch faces</li>
+          <li>Priority customer support</li>
+          <li>Members-only future product offers</li>
+        </ul>
+        <p style="font-style: italic; color: var(--gold); font-weight: 600;">"More than a watch—an elite experience."</p>
+        <a href="pricing.html" class="btn btn-secondary" style="width: 100%; margin-top: 1rem;">Join Elite</a>
+      </div>
+
+      <!-- Bundle 5 -->
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-rocket"></i>
+        </div>
+        <h3>The Innovator's Package</h3>
+        <p style="margin-bottom: 1rem;">Includes:</p>
+        <ul style="text-align: left; margin-bottom: 1.5rem; padding-left: 1.2rem; color: var(--text-muted);">
+          <li>SERENE AI Watch</li>
+          <li>Wireless charging stand</li>
+          <li>Premium protective case</li>
+          <li>Complimentary express shipping</li>
+        </ul>
+        <p style="font-style: italic; color: var(--gold); font-weight: 600;">"Designed for pioneers."</p>
+        <a href="pricing.html" class="btn btn-secondary" style="width: 100%; margin-top: 1rem;">Get Innovator's</a>
+      </div>
+  </section>
+
+  <!-- Best Choice Highlight -->
+  <section id="best-choice" class="section" style="padding-top: 2rem;">
+    <div class="pricing-featured" style="max-width: 900px; margin: 0 auto; padding: 4rem 3rem; border-radius: 24px; position: relative;">
+      <div class="pricing-badge">Best Choice for Premium Branding</div>
+      <div style="text-align: center;">
+        <div class="feature-icon" style="background: linear-gradient(45deg, var(--gold), #fbbf24); color: var(--dark-bg); width: 90px; height: 90px; font-size: 2.2rem; margin-bottom: 2rem;">
+          <i class="fas fa-gem"></i>
+        </div>
+        <h2 style="font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; margin-bottom: 1rem; background: linear-gradient(45deg, var(--primary-purple), var(--gold)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Launch Edition Exclusive</h2>
+        <p style="font-size: 1.3rem; color: var(--text-muted); margin-bottom: 2rem;">Free Personal Engraving + Extended Warranty + VIP Feature Access</p>
+
+        <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border); border-radius: 20px; padding: 2.5rem; margin-bottom: 2rem; text-align: left;">
+          <h3 style="color: var(--gold); margin-bottom: 1rem; font-size: 1.2rem; text-transform: uppercase; letter-spacing: 1px;">Limited-Time Launch Offer</h3>
+          <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-light);">
+            Purchase your SERENE AI Watch today and receive free personalized engraving, a 1-year extended warranty, and exclusive early access to future features.
+          </p>
+          <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-light); margin-top: 1rem;">
+            Experience innovation before everyone else.
+          </p>
+          <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-light); margin-top: 1rem; font-weight: 600;">
+            Secure your piece of the future today.
+          </p>
+        </div>
+
+        <div style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;">
+          <a href="pricing.html" class="btn btn-primary" style="font-size: 1.2rem; padding: 1.5rem 3rem;">
+            <i class="fas fa-shopping-cart"></i> Claim Launch Edition
+          </a>
+          <div style="background: var(--glass-bg); padding: 1.5rem 2rem; border-radius: 15px; border: 1px solid var(--glass-border); display: flex; flex-direction: column; align-items: center; justify-content: center;">
+            <div style="font-size: 1.5rem; font-weight: 700; margin-bottom: 0.5rem; background: linear-gradient(45deg, var(--primary-purple), var(--gold)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">LAUNCHVIP</div>
+            <div style="font-size: 0.9rem; color: var(--text-muted);">Coupon Code</div>
+        </div>
+    </div>
+  </section>
+
+  <!-- Trust Signals -->
+  <section class="section" style="padding-top: 4rem;">
+    <h2 class="section-title">Limited Time Offers</h2>
+    <div class="card-grid">
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-shipping-fast"></i>
+        </div>
+        <h3>Free Express Shipping</h3>
+        <p>Worldwide delivery within 3-5 business days</p>
+        <a href="pricing.html" class="btn btn-secondary" style="width: 100%; margin-top: 1rem;">Shop Now</a>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-undo"></i>
+        </div>
+        <h3>30-Day Returns</h3>
+        <p>Hassle-free returns and exchanges</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-shield-alt"></i>
+        </div>
+        <h3>Lifetime Warranty</h3>
+        <p>Premium support for life</p>
+      </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="logo">SERENE</div>
+        <p>The future of time on your wrist. Advanced AI, premium craftsmanship, and futuristic design.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      <div class="footer-links">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="colors.html">Variants</a></li>
+          <li><a href="showcase.html">Showcase</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="launch.html">Launch</a></li>
+          <li><a href="promo.html">Promotions</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Help Center</a></li>
+          <li><a href="contact.html">Warranty</a></li>
+          <li><a href="contact.html">Returns</a></li>
+          <li><a href="contact.html">Shipping</a></li>
+        </ul>
+      </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 SERENE AI Watch. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

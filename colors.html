@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Choose your perfect SERENE AI Watch variant. Classic, Sport, Elite, Titanium, Luxury Black Gold, and Limited Collector's Editions.">
+  <meta property="og:title" content="SERENE AI Watch - Variants">
+  <meta property="og:description" content="Explore all SERENE watch variants and find your perfect style.">
+  <meta property="og:type" content="website">
+  <title>Variants - SERENE AI Watch</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <div class="logo">SERENE</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="showcase.html">Showcase</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="colors.html">Variants</a></li>
+        <li><a href="launch.html">Launching</a></li>
+        <li><a href="promo.html">Promotion</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <div class="search-container" style="position: relative;">
+          <button type="button" id="search-btn" class="search-btn" aria-label="Open search" aria-expanded="false">
+            <i class="fas fa-search"></i>
+          </button>
+          <div id="search-dropdown" class="search-dropdown">
+            <input type="text" id="search-input" placeholder="Search variants..." style="width: 100%; background: none; border: none; color: var(--text-light); outline: none; margin-bottom: 1rem;">
+          </div>
+        </div>
+        <button type="button" id="cart-btn" class="cart-btn" style="position: relative;" aria-label="Shopping cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-badge" class="cart-badge" style="display: none;">0</span>
+        </button>
+        <button type="button" class="mobile-menu" aria-label="Toggle menu" aria-expanded="false">
+          <div class="hamburger"></div>
+          <div class="hamburger"></div>
+          <div class="hamburger"></div>
+        </button>
+      </div>
+    <div id="cart-popup" class="cart-popup"></div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero variant-hero">
+    <div class="variant-hero-content">
+      <div class="variant-hero-text">
+        <h1 class="section-title">Choose Your Perfect SERENE Variant</h1>
+        <p class="variant-subtitle">Designed for every lifestyle, crafted for every ambition.</p>
+      </div>
+      <div class="variant-hero-image">
+        <div class="watch-glow"></div>
+        <img id="variant-featured-image" src="PurpleWatch.jpg" alt="SERENE Classic Edition" class="watch-image">
+        <div id="variant-featured-label" class="variant-featured-label">Classic Edition</div>
+        <button type="button" id="variant-order-btn" class="btn btn-primary variant-order-btn" data-name="SERENE Classic Edition" data-price="16799" data-image="PurpleWatch.jpg" data-color="Purple">
+          <i class="fas fa-shopping-cart"></i> Order Now
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Variant Cards -->
+  <section class="section variant-section">
+    <div class="variant-grid" id="variant-grid">
+      <div class="variant-card" data-variant="classic" data-image="PurpleWatch.jpg" data-price="16799" data-color="Purple">
+        <div class="variant-image-wrapper">
+          <img src="PurpleWatch.jpg" alt="Classic Edition" class="variant-image" loading="lazy">
+          <div class="variant-overlay">
+            <button type="button" class="btn btn-secondary variant-explore-btn">
+              <i class="fas fa-eye"></i> Explore Variant
+            </button>
+          </div>
+        <div class="variant-info">
+          <h3 class="variant-name">Classic Edition</h3>
+          <p class="variant-desc">Timeless elegance meets modern intelligence. The original SERENE experience.</p>
+          <div class="variant-highlight">
+            <i class="fas fa-gem"></i> Signature AMOLED Display
+          </div>
+        </div>
+        </div>
+      </div>
+
+      <div class="variant-card" data-variant="sport" data-image="Quantum.jpg" data-price="11199" data-color="Neon Green">
+        <div class="variant-image-wrapper">
+          <img src="Quantum.jpg" alt="Sport Edition" class="variant-image" loading="lazy">
+          <div class="variant-overlay">
+            <button type="button" class="btn btn-secondary variant-explore-btn">
+              <i class="fas fa-eye"></i> Explore Variant
+            </button>
+          </div>
+        <div class="variant-info">
+          <h3 class="variant-name">Sport Edition</h3>
+          <p class="variant-desc">Built for athletes and adventurers. Rugged, lightweight, and always ready.</p>
+          <div class="variant-highlight">
+            <i class="fas fa-bolt"></i> 10 ATM Water Resistance
+          </div>
+        </div>
+        </div>
+      </div>
+
+      <div class="variant-card" data-variant="elite" data-image="GoldWatch.jpg" data-price="16799" data-color="Gold">
+        <div class="variant-image-wrapper">
+          <img src="GoldWatch.jpg" alt="Elite Edition" class="variant-image" loading="lazy">
+          <div class="variant-overlay">
+            <button type="button" class="btn btn-secondary variant-explore-btn">
+              <i class="fas fa-eye"></i> Explore Variant
+            </button>
+          </div>
+        <div class="variant-info">
+          <h3 class="variant-name">Elite Edition</h3>
+          <p class="variant-desc">Precision engineering for the distinguished professional. Power and poise.</p>
+          <div class="variant-highlight">
+            <i class="fas fa-microchip"></i> Advanced AI Suite
+          </div>
+        </div>
+        </div>
+      </div>
+
+      <div class="variant-card" data-variant="titanium" data-image="BlueWatch.jpg" data-price="16799" data-color="Blue">
+        <div class="variant-image-wrapper">
+          <img src="BlueWatch.jpg" alt="Titanium Edition" class="variant-image" loading="lazy">
+          <div class="variant-overlay">
+            <button type="button" class="btn btn-secondary variant-explore-btn">
+              <i class="fas fa-eye"></i> Explore Variant
+            </button>
+          </div>
+        <div class="variant-info">
+          <h3 class="variant-name">Titanium Edition</h3>
+          <p class="variant-desc">Aerospace-grade titanium. Uncompromising strength with featherlight comfort.</p>
+          <div class="variant-highlight">
+            <i class="fas fa-feather-alt"></i> Aerospace-Grade Build
+          </div>
+        </div>
+        </div>
+      </div>
+
+      <div class="variant-card" data-variant="luxury-gold" data-image="SilverWatch.jpg" data-price="27999" data-color="Silver">
+        <div class="variant-image-wrapper">
+          <img src="SilverWatch.jpg" alt="Luxury Gold Edition" class="variant-image" loading="lazy">
+          <div class="variant-overlay">
+            <button type="button" class="btn btn-secondary variant-explore-btn">
+              <i class="fas fa-eye"></i> Explore Variant
+            </button>
+          </div>
+        <div class="variant-info">
+          <h3 class="variant-name">Luxury Black Gold Edition</h3>
+          <p class="variant-desc">18K gold accents on premium ceramic. The epitome of opulence.</p>
+          <div class="variant-highlight">
+            <i class="fas fa-crown"></i> 18K Gold Plating
+          </div>
+        </div>
+        </div>
+      </div>
+
+      <div class="variant-card" data-variant="limited" data-image="WhiteWatch.jpg" data-price="27999" data-color="White">
+        <div class="variant-image-wrapper">
+          <img src="WhiteWatch.jpg" alt="Limited Collector's Edition" class="variant-image" loading="lazy">
+          <div class="variant-badge">LIMITED</div>
+          <div class="variant-overlay">
+            <button type="button" class="btn btn-secondary variant-explore-btn">
+              <i class="fas fa-eye"></i> Explore Variant
+            </button>
+          </div>
+        <div class="variant-info">
+          <h3 class="variant-name">Limited Collector's Edition</h3>
+          <p class="variant-desc">Numbered, rare, and extraordinary. Only 999 pieces worldwide.</p>
+          <div class="variant-highlight">
+            <i class="fas fa-certificate"></i> Numbered & Engraved
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="variant-cta">
+      <a href="pricing.html" class="btn btn-primary" style="font-size: 1.2rem; padding: 1.5rem 3rem;">
+        <i class="fas fa-shopping-cart"></i> View Pricing
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="logo">SERENE</div>
+        <p>The future of time on your wrist. Advanced AI, premium craftsmanship, and futuristic design.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="colors.html">Variants</a></li>
+          <li><a href="showcase.html">Showcase</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="launch.html">Launch</a></li>
+          <li><a href="promo.html">Promotions</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Help Center</a></li>
+          <li><a href="contact.html">Warranty</a></li>
+          <li><a href="contact.html">Returns</a></li>
+          <li><a href="contact.html">Shipping</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 SERENE AI Watch. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

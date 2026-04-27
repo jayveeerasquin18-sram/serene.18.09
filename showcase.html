@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the SERENE AI Watch in our interactive 360° showcase. See every angle and detail of the most advanced smartwatch ever created.">
+  <meta property="og:title" content="SERENE AI Watch - 360° Showcase">
+  <meta property="og:description" content="Interactive product gallery and 360° viewer for SERENE AI Watch.">
+  <meta property="og:type" content="website">
+  <title>Showcase - SERENE AI Watch</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <div class="logo">SERENE</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="showcase.html">Showcase</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="colors.html">Variants</a></li>
+        <li><a href="launch.html">Launching</a></li>
+        <li><a href="promo.html">Promotion</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <div class="search-container" style="position: relative;">
+          <button type="button" id="search-btn" class="search-btn" aria-label="Open search" aria-expanded="false">
+            <i class="fas fa-search"></i>
+          </button>
+          <div id="search-dropdown" class="search-dropdown">
+            <input type="text" id="search-input" placeholder="Search pages, features..." style="width: 100%; background: none; border: none; color: var(--text-light); outline: none; margin-bottom: 1rem;">
+          </div>
+        <button type="button" id="cart-btn" class="cart-btn" style="position: relative;" aria-label="Shopping cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-badge" class="cart-badge" style="display: none;">0</span>
+        </button>
+        <button type="button" class="mobile-menu" aria-label="Toggle menu" aria-expanded="false">
+          <div class="hamburger"></div>
+          <div class="hamburger"></div>
+          <div class="hamburger"></div>
+        </button>
+      </div>
+    <div id="cart-popup" class="cart-popup"></div>
+  </nav>
+
+  <!-- Hero Showcase -->
+  <section class="hero" style="padding: 2rem 0;">
+    <div style="text-align: center;">
+      <h1 class="section-title" style="margin-bottom: 1rem;">360° Product Showcase</h1>
+      <p style="max-width: 600px; margin: 0 auto 2rem; font-size: 1.3rem;">Experience SERENE from every angle with our interactive product gallery</p>
+
+      <div id="watch-360-container">
+        <img id="watch-frame" src="images/PineTools.com_files/row-1-column-1.png" alt="SERENE 360° view">
+        <div>← Drag to Rotate →</div>
+    </div>
+  </section>
+
+  <!-- Main Product Gallery -->
+  <section class="section">
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="PurpleWatch.jpg" alt="Front View" loading="lazy">
+      </div>
+      <div class="gallery-item">
+        <img src="sideview.png" alt="Side View" loading="lazy">
+      </div>
+      <div class="gallery-item">
+        <img src="backview.png" alt="Back View" loading="lazy">
+      </div>
+      <div class="gallery-item">
+        <img src="Purple Specs.png" alt="Detail View" loading="lazy">
+      </div>
+      <div class="gallery-item">
+        <img src="lifestyle.png" alt="Lifestyle" loading="lazy">
+      </div>
+      <div class="gallery-item">
+        <img src="onwrist.png" alt="On Wrist" loading="lazy">
+      </div>
+  </section>
+
+  <!-- Featured Angles -->
+  <section class="section" style="background: rgba(255,255,255,0.02);">
+    <h2 class="section-title" style="color: var(--text-light);">Premium Craftsmanship</h2>
+    <div class="card-grid">
+      <div class="feature-card">
+        <img src="PurpleWatch.jpg" alt="Front" style="width: 100%; border-radius: 15px; margin-bottom: 1.5rem;" loading="lazy">
+        <h3>Front View</h3>
+        <p>2.5" AMOLED display with Always-On functionality</p>
+      </div>
+      <div class="feature-card">
+        <img src="spin.jpg" alt="Side" style="width: 100%; border-radius: 15px; margin-bottom: 1.5rem;" loading="lazy">
+        <h3>360 view</h3>
+        <p>Sapphire crystal glass & titanium bezel</p>
+      </div>
+      <div class="feature-card">
+        <img src="overall.jpg" alt="Back" style="width: 100%; border-radius: 15px; margin-bottom: 1.5rem;" loading="lazy">
+        <h3>Sensor Array</h3>
+        <p>8 advanced health sensors</p>
+      </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section" style="text-align: center;">
+    <h2 class="section-title">Ready to Experience the Future?</h2>
+    <div style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; margin-top: 3rem;">
+      <a href="colors.html" class="btn btn-primary" style="font-size: 1.2rem; padding: 1.5rem 3rem;">
+        <i class="fas fa-layer-group"></i> Choose Your Variant
+      </a>
+      <a href="pricing.html" class="btn btn-secondary" style="font-size: 1.2rem; padding: 1.5rem 3rem;">
+        <i class="fas fa-dollar-sign"></i> View Pricing
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="logo">SERENE</div>
+        <p>The future of time on your wrist. Advanced AI, premium craftsmanship, and futuristic design.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      <div class="footer-links">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="colors.html">Variants</a></li>
+          <li><a href="showcase.html">Showcase</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="launch.html">Launch</a></li>
+          <li><a href="promo.html">Promotions</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Help Center</a></li>
+          <li><a href="contact.html">Warranty</a></li>
+          <li><a href="contact.html">Returns</a></li>
+          <li><a href="contact.html">Shipping</a></li>
+        </ul>
+      </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 SERENE AI Watch. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

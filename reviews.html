@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="See what customers are saying about SERENE AI Watch. Real reviews from early adopters and tech enthusiasts. 4.9/5 rating.">
+  <meta property="og:title" content="SERENE AI Watch - Customer Reviews">
+  <meta property="og:description" content="Read real reviews from SERENE AI Watch customers. 4.9/5 rating.">
+  <meta property="og:type" content="website">
+  <title>Reviews - SERENE AI Watch</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <div class="logo">SERENE</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="showcase.html">Showcase</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="colors.html">Variants</a></li>
+        <li><a href="launch.html">Launching</a></li>
+        <li><a href="promo.html">Promotion</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <div class="search-container" style="position: relative;">
+          <button type="button" id="search-btn" class="search-btn" aria-label="Open search" aria-expanded="false">
+            <i class="fas fa-search"></i>
+          </button>
+          <div id="search-dropdown" class="search-dropdown">
+            <input type="text" id="search-input" placeholder="Search reviews..." style="width: 100%; background: none; border: none; color: var(--text-light); outline: none; margin-bottom: 1rem;">
+          </div>
+        <button type="button" id="cart-btn" class="cart-btn" style="position: relative;" aria-label="Shopping cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-badge" class="cart-badge" style="display: none;">0</span>
+        </button>
+        <button type="button" class="mobile-menu" aria-label="Toggle menu" aria-expanded="false">
+          <div class="hamburger"></div>
+          <div class="hamburger"></div>
+          <div class="hamburger"></div>
+        </button>
+      </div>
+    <div id="cart-popup" class="cart-popup"></div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" style="padding: 2rem 0;">
+    <div style="text-align: center;">
+      <h1 class="section-title">What Everyone's Saying</h1>
+      <p style="max-width: 600px; margin: 0 auto 4rem; font-size: 1.3rem;">Don't just take our word for it. Hear from our early adopters and tech enthusiasts.</p>
+    </div>
+  </section>
+
+  <!-- Review Stats -->
+  <section class="section" style="background: rgba(255,255,255,0.02);">
+    <div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 2rem; text-align: center;">
+      <div>
+        <div style="font-size: 4rem; color: var(--gold); font-weight: 900;">4.9</div>
+        <div style="font-size: 1.1rem; color: var(--text-muted);">Overall Rating</div>
+        <div class="stars" style="font-size: 1.5rem; color: var(--gold); margin-top: 0.5rem;">
+          ★★★★★
+        </div>
+      <div>
+        <div style="font-size: 3rem; color: var(--primary-purple); font-weight: 700;">1,247</div>
+        <div style="font-size: 1.1rem; color: var(--text-muted);">Reviews</div>
+      <div>
+        <div style="font-size: 3rem; color: var(--gold); font-weight: 700;">98%</div>
+        <div style="font-size: 1.1rem; color: var(--text-muted);">Recommend</div>
+    </div>
+  </section>
+
+  <!-- Review Carousel -->
+  <section class="section">
+    <div class="review-carousel" style="max-width: 800px; margin: 0 auto; border-radius: 30px; overflow: hidden; box-shadow: var(--shadow-glow);">
+      <div class="review active">
+        <div class="stars">★★★★★</div>
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face" alt="Sarah M." class="reviewer-img" loading="lazy">
+        <h3 style="margin: 1rem 0 0.5rem;">Sarah M.</h3>
+        <p>"Best smartwatch I have ever owned. The AI is genuinely helpful and the build quality is insane for the price."</p>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face" alt="Mike R." class="reviewer-img" loading="lazy">
+        <h3 style="margin: 1rem 0 0.5rem;">Mike R.</h3>
+        <p>"Finally a luxury watch that doesn't sacrifice functionality. Battery life is incredible - 7+ days easy."</p>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=face" alt="Emily C." class="reviewer-img" loading="lazy">
+        <h3 style="margin: 1rem 0 0.5rem;">Emily C.</h3>
+        <p>"The health tracking is scary accurate. Caught my irregular heartbeat before my doctor did. Life saver!"</p>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face" alt="David L." class="reviewer-img" loading="lazy">
+        <h3 style="margin: 1rem 0 0.5rem;">David L.</h3>
+        <p>"As a developer, the customization options blow me away. Best API integration I've seen on a watch."</p>
+      </div>
+    
+    <!-- Dynamic Review Dots -->
+    <div id="review-dots" class="review-dots"></div>
+    
+    <div style="text-align: center; margin-top: 4rem;">
+      <a href="pricing.html" class="btn btn-primary" style="font-size: 1.2rem; padding: 1.5rem 3rem;">
+        <i class="fas fa-shopping-cart"></i> Join Satisfied Customers
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="logo">SERENE</div>
+        <p>The future of time on your wrist. Advanced AI, premium craftsmanship, and futuristic design.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      <div class="footer-links">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="colors.html">Variants</a></li>
+          <li><a href="showcase.html">Showcase</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="launch.html">Launch</a></li>
+          <li><a href="promo.html">Promotions</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Help Center</a></li>
+          <li><a href="contact.html">Warranty</a></li>
+          <li><a href="contact.html">Returns</a></li>
+          <li><a href="contact.html">Shipping</a></li>
+        </ul>
+      </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 SERENE AI Watch. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
